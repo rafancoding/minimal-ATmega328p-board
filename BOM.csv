@@ -1,0 +1,20 @@
+Part,Type,Quantity,Unit price (GBP),Line total (GBP),Link,Vendor,Funding,Notes
+ATmega328P-A,Part,1,1.80,1.80,https://www.lcsc.com/product-detail/C14877.html?s_z=s_p_ATMEGA328P-AU,LCSC,Grant,TQFP-32 Package
+CH340C,Part,1,0.43,0.43,https://www.lcsc.com/product-detail/USB_CH340C_C84681.html,LCSC,Grant,SOP-16 Package.
+USB-C Receptacle (USB2.0_16P},Part,5,0.13,0.65,https://www.lcsc.com/product-detail/USB-Type-C_Korean-Hroparts-Elec-TYPE-C-31-M-12_C165948.html,LCSC,Grant,Must match this footprint: Connector_USB:USB_C_Receptacle_HRO_TYPE-C-31-M-12. In a pack of 5.
+PRTR5V0U2X,Part,5,0.20,1.00,https://www.lcsc.com/product-detail/C12333.html?s_z=n_q_PRTR5V0U2X,LCSC,Grant,Must match this footprint: Package_TO_SOT_SMD:SOT-143. In a pack of 5.
+0603 Green LED,Part,5,0.20,1.00,https://www.lcsc.com/product-detail/C2909774.html?s_z=n_q_0603%2520green%2520led,LCSC,Grant,In a pack of 5.
+Resettable Fuse (Polyfuse),Part,5,0.19,0.95,https://www.lcsc.com/product-detail/C28326715.html?s_z=n_q_1206%2520250mA%2520PPTC,LCSC,Grant,In a pack of 5.
+16MHz Crystal,Part,5,0.076,0.38,https://www.lcsc.com/product-detail/C12676.html,LCSC,Grant,Must match this footprint: Crystal:Crystal_SMD_HC49-SD. In a pack of 5.
+Momentarily Open Button,Part,1,0.51,0.51,https://www.lcsc.com/product-detail/Tactile-Switches_C-K-PTS810SJM250SMTRLFS_C116501.html,LCSC,Grant,Must match this footprint: Button_Switch_SMD:SW_SPST_PTS810
+0603 33 pF Ceramic Capacitor,Part,5,0.77,3.85,https://www.lcsc.com/product-detail/C597158.html?s_z=n_q_0603%2520ceramic%2520capacitor%252033pF,LCSC,Grant,In a pack of 5.
+0603 100 nF Ceramic Capacitor,Part,7,0.028,0.196,https://www.lcsc.com/product-detail/C77058.html?s_z=n_q_t_0603%2520100nF%2520capacitor,LCSC,Grant,
+0805 4.7 µF Capacitor,Part,5,0.094,0.47,https://www.lcsc.com/product-detail/C437557.html?s_z=n_q_0805%25204.7uF%2520capacitor,LCSC,Grant,In a pack of 5.
+0603 5.1 kΩ Resistor,Part,5,0.14,0.70,https://www.lcsc.com/product-detail/C394543.html?s_z=n_q_t_0603%25205.1k%2520resistor,LCSC,Grant,In a pack of 5.
+0603 1 kΩ Resistor,Part,20,0.022,0.44,https://www.lcsc.com/product-detail/C110776.html?s_z=n_q_t_0603%25201k%2520resistor,LCSC,Grant,In a pack of 20.
+0603 10 kΩ Resistor,Part,20,0.018,0.36,https://www.lcsc.com/product-detail/C95204.html?s_z=n_q_t_0603%252010k%2520resistor,LCSC,Grant,In a pack of 20.
+1x6 Male Headers,Part,10,0.034,0.34,https://www.lcsc.com/product-detail/C32713272.html?s_z=n_q_p_2.54mm%25201x6P%2520straight%2520pin%2520header,LCSC,Grant,Must match this footprint: Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical. In a pack of 10.
+2x3 AVR-ISP-6 Headers,Part,10,0.035,0.35,https://www.lcsc.com/product-detail/C32713276.html?s_z=n_q_p_2.54mm%25202x3P%2520straight%2520pin%2520header,LCSC,Grant,Must match this footprint: Connector_PinHeader_2.54mm:PinHeader_2x03_P2.54mm_Vertical. In a pack of 10.
+Shipping,Shipping,1,8.00,8.00,,,Grant,This is an estimate.
+Tax,Tax or fee,1,4.11,4.11,,,Grant,This is also an estimate.
+Total,,,,25.536,,,,
