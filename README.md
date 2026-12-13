@@ -25,3 +25,4 @@ If you really want to use this...
 4. Generate the manufacturing files or use the Gerbers
 5. Assemble the PCB
 
+(Note in the BOM that I've written that my funding is a grant, you don't need a grant to buy stuff)
