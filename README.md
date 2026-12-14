@@ -26,7 +26,7 @@ If you really want to use this...
 5. Assemble the PCB
 
 (Note in the BOM that I've written that my funding is a grant, you don't need a grant to buy stuff)
-<img width="938" height="699" alt="picture 9" src="https://github.com/user-attachments/assets/25004bf1-5a1e-4fea-b6fb-f87b14ced85d" />
-<img width="651" height="642" alt="picture 8" src="https://github.com/user-attachments/assets/d6e795ed-90c0-46ee-aae0-889df8678ed2" />
-<img width="861" height="824" alt="picture 7" src="https://github.com/user-attachments/assets/4cedaed0-2465-4d88-8d1b-99b8086f55fc" />
 <img width="1081" height="759" alt="picture 6" src="https://github.com/user-attachments/assets/da806ba8-4c8b-4d3b-9c6e-a8cf68205dfc" />
+<img width="861" height="824" alt="picture 7" src="https://github.com/user-attachments/assets/4cedaed0-2465-4d88-8d1b-99b8086f55fc" />
+<img width="651" height="642" alt="picture 8" src="https://github.com/user-attachments/assets/d6e795ed-90c0-46ee-aae0-889df8678ed2" />
+<img width="938" height="699" alt="picture 9" src="https://github.com/user-attachments/assets/25004bf1-5a1e-4fea-b6fb-f87b14ced85d" />
