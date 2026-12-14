@@ -1,0 +1,27 @@
+
+#  -- KiCad temporary and lock files -- 
+
+*.lck
+*.kicad_prl
+
+# -- KiCad local history and backups -- 
+
+.history/
+*-backups/
+
+# -- Operating system files --
+
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# -- Editor temporary files -- 
+
+*.swp
+*.swo
+*~
+
+# -- Temporary exports --
+
+*.tmp
+*.bak
