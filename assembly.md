@@ -57,12 +57,12 @@ So what do you need to create this?
 
   You can also use an AVR-ISP programmer and connect it to the AVR-ISP headers
 
-  If it doesn't power on                       - Check the cable, connector, fuse and power
-  If your computer doesn't detect the board    - Check the connection and CH340C
-  If no serial port appears                    - Check the driver and cable
-  If the firmware won't upload                 - Check if there's a bootloader, or if the port and board settings are correct
-  If the ISP programmer doesn't detect the MCU - Check the ISP wiring, clock config and the power
-  If the LED doesn't work                      - Check the LED polarity, resistors and the circuit
+  If it doesn't power on                       - Check the cable, connector, fuse and power\
+  If your computer doesn't detect the board    - Check the connection and CH340C\
+  If no serial port appears                    - Check the driver and cable\
+  If the firmware won't upload                 - Check if there's a bootloader, or if the port and board settings are correct\
+  If the ISP programmer doesn't detect the MCU - Check the ISP wiring, clock config and the power\
+  If the LED doesn't work                      - Check the LED polarity, resistors and the circuit\
   If the board starts to overheat              - It has probably short-circuited, so check component orientations and power
 
    
